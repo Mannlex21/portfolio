@@ -40,6 +40,15 @@
 							"Local Environment Automation: Created a script that starts WildFly, builds and deploys the Java backend and launches the React + Vite frontend, together or separately.",
 							"Technical Documentation: Wrote a wiki with installation and configuration guides so that developers new to the application can run it locally."
 						]
+					},
+					{
+						"name": "Project: Collections (SAT)",
+						"description": [
+							"Incident Handling: Handle incidents reported on the Collections application, from analysis to resolution or documented rejection.",
+							"Data Analysis & Correction: Prepare SQL query scripts to investigate each case and apply data fixes, validating the results in production.",
+							"Release Handover: Version documentation, scripts and traceability matrix in GitLab, request peer review and manage package approval and promotion with the release team.",
+							"Root Cause Analysis: Document the RCA with the areas involved when a problem is not an application incident."
+						]
 					}
 				]
 			},

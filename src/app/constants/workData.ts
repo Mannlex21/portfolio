@@ -21,6 +21,7 @@ export const WORK_EXPERIENCES: WorkExperienceItem[] = [
 			"Java",
 			"WildFly",
 			"Oracle DB",
+			"GitLab",
 		],
 	},
 	{

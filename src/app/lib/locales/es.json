@@ -40,6 +40,15 @@
 							"Automatización del Entorno Local: Creé un script que levanta WildFly, compila y despliega el backend Java e inicia el front en React con Vite, en conjunto o por separado.",
 							"Documentación Técnica: Elaboré una wiki con guías de instalación y configuración para que un desarrollador sin contacto previo pueda levantar el aplicativo."
 						]
+					},
+					{
+						"name": "Proyecto: Cobranza (SAT)",
+						"description": [
+							"Atención de Incidencias: Atiendo incidentes reportados en el aplicativo de Cobranza, desde el análisis hasta su cambio a resuelto o su rechazo documentado.",
+							"Análisis y Corrección de Datos: Preparo scripts SQL de consulta para investigar cada caso y aplico las correcciones de datos, validando el resultado en el ambiente productivo.",
+							"Entrega a Liberación: Versiono documentación, scripts y matriz en GitLab, solicito revisión por pares y gestiono la carátula y la promoción del paquete con el equipo de liberación.",
+							"Análisis de Causa Raíz: Documento el RCA con las áreas involucradas cuando un problema no corresponde a una incidencia del aplicativo."
+						]
 					}
 				]
 			},
