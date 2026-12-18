@@ -124,6 +124,30 @@
 		},
 		"items": [
 			{
+				"id": "coco",
+				"title": "Coco — Delivery local",
+				"category": "Full-Stack / Plataforma móvil",
+				"description": "Plataforma de pedidos y mandados para pueblos de México, con apps para clientes, negocios y repartidores sobre un mismo backend.",
+				"longDescription": "Coco conecta a clientes, negocios locales y repartidores, y da estructura a los «mandaditos» informales; arranca en Tuxpan, Nayarit. Son tres apps móviles con React Native y Expo en un monorepo que comparte dominio, tema y lógica, más un panel de administración y un sitio web.",
+				"responsibilities": [
+					"Arquitectura de un monorepo con npm Workspaces y un paquete compartido (entidades, componentes, hooks y tema) para las apps.",
+					"App de clientes: directorio de negocios, carrito, envío, recoger o cita, seguimiento de pedidos y mandados con contraofertas.",
+					"App de negocios: catálogo con modificadores, recepción de pedidos, asignación de repartidores, horarios y panel con métricas.",
+					"Backend en Supabase: PostgreSQL con políticas RLS, actualizaciones en tiempo real, almacenamiento, Edge Functions y notificaciones push."
+				],
+				"challenges": "Coordinar en tiempo real a tres actores sobre un mismo pedido, con vencimiento de aceptación, asignación de repartidor y reglas de cancelación resueltas en la base de datos.",
+				"tags": [
+					"React Native",
+					"Expo",
+					"TypeScript",
+					"Supabase",
+					"PostgreSQL",
+					"Zustand",
+					"Edge Functions",
+					"Next.js"
+				]
+			},
+			{
 				"id": "recetario-ai",
 				"title": "Recetario Interactivo con IA",
 				"category": "Full-Stack / AI Web App",
@@ -192,7 +216,8 @@
 					"Lucide Vue"
 				]
 			}
-		]
+		],
+		"comingSoon": "Próximamente"
 	},
 	"certifications": {
 		"tag": "... /Educación & Certificados ...",
@@ -223,8 +248,6 @@
 		"close": "Cerrar",
 		"openMenu": "Abrir menú",
 		"closeMenu": "Cerrar menú",
-		"mobileView": "Vista móvil",
-		"desktopView": "Vista escritorio",
 		"screenshot": "Captura",
 		"profileAlt": "Foto de Manuel Alejandro, desarrollador Full-stack"
 	},

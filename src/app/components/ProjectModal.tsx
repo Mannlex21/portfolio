@@ -9,8 +9,9 @@ import {
 	Image as ImageIcon,
 } from "lucide-react";
 import { ProjectMedia } from "@/app/constants/projectsData";
-import { SafeImage } from "@/app/components/SafeImage";
+import Image from "next/image";
 import { Modal } from "@/app/components/Modal";
+import { StoreButtons } from "@/app/components/StoreButtons";
 import { useLanguage } from "@/app/context/LanguageContext";
 import type { TranslationSchema } from "@/app/lib/i18n";
 
@@ -132,6 +133,10 @@ export function ProjectModal({ project, onClose, labels }: ProjectModalProps) {
 						</div>
 					</div>
 
+					{project.media?.stores && (
+						<StoreButtons stores={project.media.stores} />
+					)}
+
 					{/* Galería de Imágenes (Al final del scroll, tamaño completo) */}
 					{images.length > 0 && (
 						<div className="space-y-4 pt-4 border-t border-[#3D3D3D]/60">
@@ -141,21 +146,13 @@ export function ProjectModal({ project, onClose, labels }: ProjectModalProps) {
 							</h3>
 							<div className="flex flex-col gap-6">
 								{images.map((image, index) => (
-									<div
-										key={image.url}
-										className={`relative w-full rounded-2xl bg-[#121212] border border-[#3D3D3D] overflow-hidden shadow-xl shrink-0 ${
-											image.type === "mobile"
-												? "aspect-[9/16] max-w-xs mx-auto"
-												: "aspect-video"
-										}`}
-									>
-										<SafeImage
-											src={image.url}
-											alt={`${project.title} — ${t.common.screenshot} ${index + 1}`}
-											fallbackText={`${t.common.screenshot} ${index + 1}`}
-											fit="contain"
-										/>
-									</div>
+									<Image
+										key={image.src}
+										src={image}
+										alt={`${project.title} — ${t.common.screenshot} ${index + 1}`}
+										sizes="(max-width: 896px) 100vw, 896px"
+										className="mx-auto h-auto w-auto max-w-full max-h-[70vh] rounded-2xl border border-[#3D3D3D] shadow-xl"
+									/>
 								))}
 							</div>
 						</div>

@@ -6,11 +6,21 @@ import { ArrowUpRight } from "lucide-react";
 import { useLanguage } from "@/app/context/LanguageContext";
 import { PROJECTS_MEDIA } from "@/app/constants/projectsData";
 import { ProjectCollage } from "@/app/components/ProjectCollage";
+import { planCollages } from "@/app/lib/collage";
+import { StoreButtons } from "@/app/components/StoreButtons";
 import {
 	ProjectModal,
 	FullProject,
 	ProjectText,
 } from "@/app/components/ProjectModal";
+
+// Se calculan juntos para que los proyectos no repitan organización.
+const IDS = Object.keys(PROJECTS_MEDIA);
+const GALLERIES = IDS.map((id) =>
+	PROJECTS_MEDIA[id].images.map((image) => image.width / image.height),
+);
+const WIDE = planCollages(GALLERIES, 4 / 3);
+const NARROW = planCollages(GALLERIES, 4 / 5);
 
 export default function ProjectsSection() {
 	const { t } = useLanguage();
@@ -84,6 +94,10 @@ export default function ProjectsSection() {
 										{project.description}
 									</p>
 
+									{media?.stores && (
+										<StoreButtons stores={media.stores} />
+									)}
+
 									{/* Acciones */}
 									<div className="flex items-center gap-4 pt-4">
 										<button
@@ -135,8 +149,13 @@ export default function ProjectsSection() {
 								{/* Columna Imágenes con el nuevo Componente Collage */}
 								<div className="w-full lg:w-7/12">
 									<ProjectCollage
-										images={media?.images}
+										images={media?.images ?? []}
+										layouts={{
+											wide: WIDE[IDS.indexOf(project.id)],
+											narrow: NARROW[IDS.indexOf(project.id)],
+										}}
 										title={project.title}
+										onSelect={() => setSelectedProject(project)}
 									/>
 								</div>
 							</div>

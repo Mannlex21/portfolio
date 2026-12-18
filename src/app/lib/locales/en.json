@@ -124,6 +124,30 @@
 		},
 		"items": [
 			{
+				"id": "coco",
+				"title": "Coco — Local Delivery",
+				"category": "Full-Stack / Mobile Platform",
+				"description": "Ordering and errand platform for small towns in Mexico, with apps for customers, businesses and drivers on a single backend.",
+				"longDescription": "Coco connects customers, local businesses and delivery drivers, bringing structure to informal errand services, starting in Tuxpan, Nayarit. It is made of three React Native and Expo mobile apps in a monorepo sharing domain, theme and logic, plus an admin panel and a website.",
+				"responsibilities": [
+					"Architected an npm Workspaces monorepo with a shared package (entities, components, hooks and theme) across the apps.",
+					"Customer app: business directory, cart, delivery, pickup or appointment, order tracking and errands with counter-offers.",
+					"Business app: catalog with modifiers, incoming orders, driver assignment, opening hours and a metrics dashboard.",
+					"Supabase backend: PostgreSQL with RLS policies, realtime updates, storage, Edge Functions and push notifications."
+				],
+				"challenges": "Coordinating three actors around the same order in real time, with acceptance deadlines, driver assignment and cancellation rules enforced in the database.",
+				"tags": [
+					"React Native",
+					"Expo",
+					"TypeScript",
+					"Supabase",
+					"PostgreSQL",
+					"Zustand",
+					"Edge Functions",
+					"Next.js"
+				]
+			},
+			{
 				"id": "recetario-ai",
 				"title": "Interactive Recipe Book with AI",
 				"category": "Full-Stack / AI Web App",
@@ -192,7 +216,8 @@
 					"Lucide Vue"
 				]
 			}
-		]
+		],
+		"comingSoon": "Coming soon"
 	},
 	"certifications": {
 		"tag": "... /Education & Certifications ...",
@@ -223,8 +248,6 @@
 		"close": "Close",
 		"openMenu": "Open menu",
 		"closeMenu": "Close menu",
-		"mobileView": "Mobile view",
-		"desktopView": "Desktop view",
 		"screenshot": "Screenshot",
 		"profileAlt": "Photo of Manuel Alejandro, Full-stack developer"
 	},
