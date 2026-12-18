@@ -28,9 +28,24 @@
 			"technologies": "Tecnologías y Herramientas Utilizadas"
 		},
 		"items": {
+			"people-media": {
+				"role": "Desarrollador Full Stack Senior",
+				"duration": "Presente",
+				"projects": [
+					{
+						"name": "Proyecto: Devoluciones y Compensaciones (SAT)",
+						"description": [
+							"Liberación a Producción: Retomé el sistema tras la transición del contrato y participo en la liberación de Devoluciones y Compensaciones a producción.",
+							"Soporte y Corrección de Errores: Analizo y resuelvo las incidencias que surgen durante la salida a producción.",
+							"Automatización del Entorno Local: Creé un script que levanta WildFly, compila y despliega el backend Java e inicia el front en React con Vite, en conjunto o por separado.",
+							"Documentación Técnica: Elaboré una wiki con guías de instalación y configuración para que un desarrollador sin contacto previo pueda levantar el aplicativo."
+						]
+					}
+				]
+			},
 			"sye-software": {
 				"role": "Desarrollador Frontend Advisor",
-				"duration": "Presente",
+				"duration": "1 año 8 meses",
 				"projects": [
 					{
 						"name": "Proyecto: Devoluciones y Compensaciones (SAT)",

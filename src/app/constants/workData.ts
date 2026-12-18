@@ -3,16 +3,30 @@ export interface WorkExperienceItem {
 	id: string;
 	company: string;
 	period: string;
-	location: string;
+	location?: string;
 	stack: string;
 	technologies: string[];
 }
 
 export const WORK_EXPERIENCES: WorkExperienceItem[] = [
 	{
+		id: "people-media",
+		company: "People Media Group",
+		period: "10/2026 — Presente",
+		stack: "React, Java & Oracle SQL",
+		technologies: [
+			"React",
+			"TypeScript",
+			"Vite",
+			"Java",
+			"WildFly",
+			"Oracle DB",
+		],
+	},
+	{
 		id: "sye-software",
 		company: "SYE Software",
-		period: "01/2025 — Presente",
+		period: "01/2025 — 09/2026",
 		location: "Ciudad de México",
 		stack: "React, Angular 17 & Oracle SQL",
 		technologies: [

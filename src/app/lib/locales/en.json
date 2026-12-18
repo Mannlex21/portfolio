@@ -28,9 +28,24 @@
 			"technologies": "Technologies & Tools Used"
 		},
 		"items": {
+			"people-media": {
+				"role": "Senior Full Stack Developer",
+				"duration": "Present",
+				"projects": [
+					{
+						"name": "Project: Tax Refunds & Compensations (SAT)",
+						"description": [
+							"Production Release: Took the system back up after the contract transition and take part in releasing Tax Refunds & Compensations to production.",
+							"Support & Bug Fixing: Investigate and resolve the issues that arise during the production rollout.",
+							"Local Environment Automation: Created a script that starts WildFly, builds and deploys the Java backend and launches the React + Vite frontend, together or separately.",
+							"Technical Documentation: Wrote a wiki with installation and configuration guides so that developers new to the application can run it locally."
+						]
+					}
+				]
+			},
 			"sye-software": {
 				"role": "Frontend Advisor Developer",
-				"duration": "Present",
+				"duration": "1 year 8 months",
 				"projects": [
 					{
 						"name": "Project: Tax Refunds & Compensations (SAT)",
