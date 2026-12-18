@@ -1,7 +1,7 @@
 // components/HeroSection.tsx
 "use client";
 
-import { ArrowDownRight, ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { useLanguage } from "@/app/context/LanguageContext";
 import Link from "next/link";
 import { SocialLinksBar } from "../components/SocialLinksBar";
@@ -15,7 +15,7 @@ export default function HeroSection() {
 			<div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
 				{/* 1. "Full-stack" */}
 				<div className="order-1 lg:col-span-7">
-					<h1 className="font-sans text-6xl sm:text-8xl md:text-9xl font-bold text-white tracking-tight leading-none text-start">
+					<h1 className="font-sans text-6xl sm:text-8xl md:text-9xl lg:text-8xl xl:text-9xl font-bold text-white tracking-tight leading-none text-start">
 						{t.about.heroTitle1}
 					</h1>
 				</div>
@@ -47,7 +47,7 @@ export default function HeroSection() {
 
 				{/* 4. "Developer" */}
 				<div className="order-2 lg:order-4 lg:col-span-7 flex justify-end">
-					<h1 className="font-sans text-6xl sm:text-8xl md:text-9xl font-bold text-white tracking-tight leading-none">
+					<h1 className="font-sans text-6xl sm:text-8xl md:text-9xl lg:text-8xl xl:text-9xl font-bold text-white tracking-tight leading-none">
 						{t.about.heroTitle2}
 					</h1>
 				</div>

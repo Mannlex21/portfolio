@@ -31,7 +31,7 @@ export default function AboutSection() {
 					<div className="relative w-[80%] h-[380px] sm:h-[460px] rounded-[2rem] overflow-hidden border border-[#2A2A2A] bg-[#121212] shadow-2xl transition-transform hover:-translate-y-0.5 duration-300">
 						<Image
 							src="/images/profile.png"
-							alt="Manuel Alejandro - Fullstack Developer"
+							alt={t.common.profileAlt}
 							fill
 							sizes="(max-width: 1024px) 80vw, 30vw"
 							className="object-cover transition-all duration-700 ease-in-out"

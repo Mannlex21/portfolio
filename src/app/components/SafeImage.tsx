@@ -8,6 +8,7 @@ interface SafeImageProps {
 	alt: string;
 	fallbackText: string;
 	priority?: boolean;
+	fit?: "cover" | "contain";
 }
 
 export function SafeImage({
@@ -15,6 +16,7 @@ export function SafeImage({
 	alt,
 	fallbackText,
 	priority = false,
+	fit = "cover",
 }: SafeImageProps) {
 	const [hasError, setHasError] = useState(false);
 
@@ -36,7 +38,7 @@ export function SafeImage({
 				priority={priority}
 				sizes="(max-width: 1024px) 100vw, 50vw"
 				onError={() => setHasError(true)}
-				className="object-cover"
+				className={fit === "contain" ? "object-contain" : "object-cover"}
 			/>
 		</div>
 	);

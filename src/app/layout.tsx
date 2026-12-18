@@ -29,6 +29,13 @@ export const metadata: Metadata = {
 		"Portfolio",
 	],
 	authors: [{ name: "Manuel Murillo" }],
+	openGraph: {
+		type: "website",
+		locale: "es_MX",
+		alternateLocale: "en_US",
+		siteName: "Manuel Murillo",
+	},
+	twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({

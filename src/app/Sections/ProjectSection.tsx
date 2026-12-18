@@ -93,8 +93,7 @@ export default function ProjectsSection() {
 											className="group inline-flex items-center gap-3 bg-[#F5F5F5] hover:bg-white text-[#121212] pl-6 pr-2 py-2 rounded-full transition-all duration-300 shadow-lg cursor-pointer"
 										>
 											<span className="font-serif italic text-base font-medium">
-												{t.projects.seeMore ||
-													"Ver más"}
+												{t.projects.seeMore}
 											</span>
 											<div className="w-8 h-8 rounded-full bg-[#121212] text-white flex items-center justify-center group-hover:scale-105 transition-transform">
 												<ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
@@ -106,7 +105,8 @@ export default function ProjectsSection() {
 												href={media.githubUrl}
 												target="_blank"
 												rel="noreferrer"
-												title="Ver código en GitHub"
+												title={t.projects.modalLabels.viewCode}
+												aria-label={t.projects.modalLabels.viewCode}
 												className="w-11 h-11 rounded-full border border-[#3D3D3D] bg-[#1E1E1E]/60 hover:bg-white hover:text-black text-[#A6A6A6] flex items-center justify-center transition-all duration-300"
 											>
 												<svg
@@ -122,7 +122,8 @@ export default function ProjectsSection() {
 												href={media.liveUrl}
 												target="_blank"
 												rel="noreferrer"
-												title="Ver Demo en vivo"
+												title={t.projects.modalLabels.tryDemo}
+												aria-label={t.projects.modalLabels.tryDemo}
 												className="w-11 h-11 rounded-full border border-[#3D3D3D] bg-[#1E1E1E]/60 hover:bg-white hover:text-black text-[#A6A6A6] flex items-center justify-center transition-all duration-300"
 											>
 												<ArrowUpRight className="w-5 h-5" />

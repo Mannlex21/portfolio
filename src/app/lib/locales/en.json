@@ -119,7 +119,8 @@
 			"challenges": "Technical Challenge & Solution",
 			"technologies": "Technologies & Tools Used",
 			"viewCode": "View Code on GitHub",
-			"tryDemo": "Try Live Demo"
+			"tryDemo": "Try Live Demo",
+			"gallery": "Screenshots"
 		},
 		"items": [
 			{
@@ -196,16 +197,36 @@
 	"certifications": {
 		"tag": "... /Education & Certifications ...",
 		"title": "Degrees & Courses",
-		"subtitle": "University background, technical certifications, and software development specializations."
+		"subtitle": "University background, technical certifications, and software development specializations.",
+		"viewCredential": "View credential",
+		"degree": "Professional degree",
+		"items": {
+			"degree-eng": {
+				"title": "B.Eng. in Computer Systems Engineering"
+			}
+		}
 	},
 	"contact": {
 		"tag": "... /Contacts ...",
 		"title": "Let's work together?",
 		"subtitle": "Available for projects, frontend consulting, or Senior Full-stack roles. Send me a message and let's talk.",
 		"role": "Full-stack developer",
-		"siteTitle": "Site",
-		"poweredBy": "Powered by Next.js /",
-		"styledWith": "Styled with Tailwind CSS /",
-		"writtenIn": "Written in TypeScript"
-	}
+		"directContact": "Direct contact",
+		"available": "Available",
+		"cardTitle": "Have a project in mind?",
+		"cardText": "Reach me on your preferred channel and let's talk.",
+		"sendEmail": "Send email",
+		"sendWhatsapp": "Send WhatsApp",
+		"whatsappMessage": "Hi Manuel, I saw your portfolio and would like to talk."
+	},
+	"common": {
+		"close": "Close",
+		"openMenu": "Open menu",
+		"closeMenu": "Close menu",
+		"mobileView": "Mobile view",
+		"desktopView": "Desktop view",
+		"screenshot": "Screenshot",
+		"profileAlt": "Photo of Manuel Alejandro, Full-stack developer"
+	},
+	"socialCv": "Download CV"
 }

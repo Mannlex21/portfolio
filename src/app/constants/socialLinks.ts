@@ -14,7 +14,10 @@ export interface SocialLink {
 	download?: boolean;
 }
 
-export function getSocialLinks(lang: "es" | "en"): SocialLink[] {
+export function getSocialLinks(
+	lang: "es" | "en",
+	cvLabel: string,
+): SocialLink[] {
 	return [
 		{
 			id: "github",
@@ -30,7 +33,7 @@ export function getSocialLinks(lang: "es" | "en"): SocialLink[] {
 		},
 		{
 			id: "cv",
-			label: lang === "es" ? "Descargar CV" : "Download CV",
+			label: cvLabel,
 			url:
 				lang === "es"
 					? "/CV_Manuel_Murillo_ES.pdf"

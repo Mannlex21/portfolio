@@ -119,7 +119,8 @@
 			"challenges": "Desafío Técnico & Solución",
 			"technologies": "Tecnologías y Herramientas Utilizadas",
 			"viewCode": "Ver Código en GitHub",
-			"tryDemo": "Probar Demo"
+			"tryDemo": "Probar Demo",
+			"gallery": "Capturas de pantalla"
 		},
 		"items": [
 			{
@@ -196,16 +197,36 @@
 	"certifications": {
 		"tag": "... /Educación & Certificados ...",
 		"title": "Títulos y Cursos",
-		"subtitle": "Formación universitaria, certificaciones técnicas y especializaciones en desarrollo de software."
+		"subtitle": "Formación universitaria, certificaciones técnicas y especializaciones en desarrollo de software.",
+		"viewCredential": "Ver credencial",
+		"degree": "Título profesional",
+		"items": {
+			"degree-eng": {
+				"title": "Ingeniería en Sistemas Computacionales"
+			}
+		}
 	},
 	"contact": {
 		"tag": "... /Contacto ...",
 		"title": "¿Trabajamos juntos?",
 		"subtitle": "Disponible para proyectos, asesorías frontend o roles Full-stack Senior. Envíame un mensaje y platicamos.",
 		"role": "Full-stack Developer",
-		"siteTitle": "Sitio",
-		"poweredBy": "Impulsado por Next.js /",
-		"styledWith": "Estilizado con Tailwind CSS /",
-		"writtenIn": "Escrito en TypeScript"
-	}
+		"directContact": "Contacto directo",
+		"available": "Disponible",
+		"cardTitle": "¿Tienes un proyecto en mente?",
+		"cardText": "Escríbeme por tu canal preferido y lo platicamos.",
+		"sendEmail": "Enviar correo",
+		"sendWhatsapp": "Enviar WhatsApp",
+		"whatsappMessage": "Hola Manuel, vi tu portafolio y me gustaría platicar."
+	},
+	"common": {
+		"close": "Cerrar",
+		"openMenu": "Abrir menú",
+		"closeMenu": "Cerrar menú",
+		"mobileView": "Vista móvil",
+		"desktopView": "Vista escritorio",
+		"screenshot": "Captura",
+		"profileAlt": "Foto de Manuel Alejandro, desarrollador Full-stack"
+	},
+	"socialCv": "Descargar CV"
 }

@@ -1,7 +1,6 @@
 // components/FooterSection.tsx
 "use client";
 
-import Link from "next/link";
 import { ArrowUpRight, Mail, MessageCircle } from "lucide-react";
 import { useLanguage } from "@/app/context/LanguageContext";
 import { SocialLinksBar } from "@/app/components/SocialLinksBar";
@@ -55,21 +54,20 @@ export default function FooterSection() {
 						<div className="w-full bg-[#121212] border border-[#262626] rounded-3xl p-6 space-y-4 shadow-lg max-w-100">
 							<div className="flex items-center justify-between">
 								<span className="font-mono text-xs text-[#888888]">
-									Contacto directo
+									{t.contact.directContact}
 								</span>
 								<span className="flex items-center gap-1.5 font-mono text-xs text-emerald-400">
 									<span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-									Disponible
+									{t.contact.available}
 								</span>
 							</div>
 
 							<div>
 								<h4 className="font-sans text-base font-semibold text-white">
-									¿Tienes un proyecto en mente?
+									{t.contact.cardTitle}
 								</h4>
 								<p className="font-mono text-xs text-[#888888] mt-1">
-									Escríbeme por tu canal preferido y lo
-									platicamos.
+									{t.contact.cardText}
 								</p>
 							</div>
 
@@ -81,7 +79,7 @@ export default function FooterSection() {
 								>
 									<span className="flex items-center gap-2">
 										<Mail className="w-3.5 h-3.5 text-[#555555]" />
-										Enviar Correo
+										{t.contact.sendEmail}
 									</span>
 									<div className="flex items-center justify-center bg-[#121212] text-white w-7 h-7 rounded-full">
 										<ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
@@ -90,14 +88,14 @@ export default function FooterSection() {
 
 								{/* Botón 2: WhatsApp */}
 								<a
-									href={getWhatsappUrl()}
+									href={getWhatsappUrl(t.contact.whatsappMessage)}
 									target="_blank"
 									rel="noopener noreferrer"
 									className="group flex items-center justify-between w-full bg-[#1A1A1A] hover:bg-[#222222] text-[#CCCCCC] hover:text-white border border-[#262626] rounded-full pl-4 pr-1 py-1 text-xs font-mono font-medium transition-all duration-300 active:scale-95"
 								>
 									<span className="flex items-center gap-2">
 										<MessageCircle className="w-3.5 h-3.5 text-emerald-400" />
-										Enviar WhatsApp
+										{t.contact.sendWhatsapp}
 									</span>
 									<div className="flex items-center justify-center bg-[#262626] text-white w-7 h-7 rounded-full">
 										<ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />

@@ -32,8 +32,8 @@ const BRAND_ICONS: Record<string, React.ReactNode> = {
 };
 
 export function SocialLinksBar() {
-	const { language } = useLanguage();
-	const links = getSocialLinks(language as "es" | "en");
+	const { language, t } = useLanguage();
+	const links = getSocialLinks(language, t.socialCv);
 
 	return (
 		<div className="flex flex-wrap items-center justify-center lg:justify-start gap-3">

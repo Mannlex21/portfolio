@@ -1,10 +1,10 @@
 // components/WorkModal.tsx
 "use client";
 
-import { useEffect } from "react";
 import { X, Calendar, MapPin, FolderGit2 } from "lucide-react";
 import { WorkExperienceItem } from "@/app/constants/workData";
 import { useLanguage } from "../context/LanguageContext";
+import { Modal } from "./Modal";
 
 interface WorkModalProps {
 	experience: WorkExperienceItem | null;
@@ -14,35 +14,18 @@ interface WorkModalProps {
 export function WorkModal({ experience, onClose }: WorkModalProps) {
 	const { t } = useLanguage();
 
-	useEffect(() => {
-		const handleKeyDown = (e: KeyboardEvent) => {
-			if (e.key === "Escape") onClose();
-		};
-		if (experience) {
-			document.body.style.overflow = "hidden";
-			window.addEventListener("keydown", handleKeyDown);
-		}
-		return () => {
-			document.body.style.overflow = "auto";
-			window.removeEventListener("keydown", handleKeyDown);
-		};
-	}, [experience, onClose]);
-
 	if (!experience) return null;
 
 	const translation =
 		t.work.items[experience.id as keyof typeof t.work.items];
 
 	return (
-		<div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 lg:p-8 bg-black/80 backdrop-blur-sm animate-fade-in">
-			{/* Backdrop */}
-			<div className="absolute inset-0" onClick={onClose} />
-
-			{/* Contenido del Modal (Crece a max-w-4xl en md y max-w-5xl en xl, con mayor altura) */}
-			<div className="relative w-full max-w-2xl md:max-w-4xl xl:max-w-5xl max-h-[90vh] bg-[#141414] border border-[#2D2D2D] rounded-3xl p-6 sm:p-8 lg:p-10 z-10 text-white shadow-2xl flex flex-col overflow-hidden">
+		<Modal onClose={onClose} labelledBy="work-modal-title">
+			<div className="relative w-full max-w-2xl md:max-w-4xl xl:max-w-5xl max-h-[90vh] bg-[#141414] border border-[#2D2D2D] rounded-3xl p-6 sm:p-8 lg:p-10 text-white shadow-2xl flex flex-col overflow-hidden">
 				{/* Botón Cerrar */}
 				<button
 					onClick={onClose}
+					aria-label={t.common.close}
 					className="absolute top-6 right-6 p-2.5 rounded-full bg-[#1E1E1E] text-[#A6A6A6] hover:text-white hover:bg-[#2A2A2A] transition-colors cursor-pointer z-20"
 				>
 					<X className="w-5 h-5" />
@@ -53,7 +36,9 @@ export function WorkModal({ experience, onClose }: WorkModalProps) {
 					<span className="font-mono text-xs text-[#A6A6A6] uppercase tracking-wider">
 						{translation?.role}
 					</span>
-					<h3 className="text-2xl sm:text-3xl lg:text-4xl font-sans font-bold text-white">
+					<h3
+						id="work-modal-title"
+						className="text-2xl sm:text-3xl lg:text-4xl font-sans font-bold text-white">
 						{experience.company}
 					</h3>
 					<div className="flex flex-wrap items-center gap-4 text-xs font-mono text-[#A6A6A6] pt-1">
@@ -75,8 +60,8 @@ export function WorkModal({ experience, onClose }: WorkModalProps) {
 
 				<hr className="my-6 border-[#2A2A2A] shrink-0" />
 
-				{/* Cuerpo Scrolleable con clase custom-scrollbar y padding adaptativo */}
-				<div className="overflow-y-auto pr-3 sm:pr-5 space-y-8 custom-scrollbar">
+				{/* Cuerpo Scrolleable */}
+				<div className="overflow-y-auto pr-3 sm:pr-5 space-y-8">
 					{/* Agrupación de Proyectos Internos */}
 					<div className="space-y-6">
 						{translation?.projects.map((proj, pIdx) => (
@@ -118,6 +103,6 @@ export function WorkModal({ experience, onClose }: WorkModalProps) {
 					</div>
 				</div>
 			</div>
-		</div>
+		</Modal>
 	);
 }
