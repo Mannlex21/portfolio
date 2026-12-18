@@ -5,7 +5,7 @@ import {
 	CheckCircle2,
 	Code2,
 	Rocket,
-	ArrowUpRight,
+	Globe,
 	Image as ImageIcon,
 } from "lucide-react";
 import { ProjectMedia } from "@/app/constants/projectsData";
@@ -133,10 +133,6 @@ export function ProjectModal({ project, onClose, labels }: ProjectModalProps) {
 						</div>
 					</div>
 
-					{project.media?.stores && (
-						<StoreButtons stores={project.media.stores} />
-					)}
-
 					{/* Galería de Imágenes (Al final del scroll, tamaño completo) */}
 					{images.length > 0 && (
 						<div className="space-y-4 pt-4 border-t border-[#3D3D3D]/60">
@@ -161,7 +157,7 @@ export function ProjectModal({ project, onClose, labels }: ProjectModalProps) {
 
 				{/* Enlaces / Acciones Fijos */}
 				{(project.media?.githubUrl || project.media?.liveUrl) && (
-					<div className="flex items-center gap-4 p-6 sm:px-8 border-t border-[#3D3D3D] shrink-0 bg-[#181818]">
+					<div className="flex flex-wrap items-center gap-4 p-6 sm:px-8 border-t border-[#3D3D3D] shrink-0 bg-[#181818]">
 						{project.media?.githubUrl && (
 							<a
 								href={project.media.githubUrl}
@@ -180,8 +176,14 @@ export function ProjectModal({ project, onClose, labels }: ProjectModalProps) {
 								className="inline-flex items-center gap-2 font-mono text-xs bg-white text-black hover:bg-[#E5E5E5] px-5 py-2.5 rounded-full transition-all duration-300"
 							>
 								{labels.tryDemo}
-								<ArrowUpRight className="w-4 h-4" />
+								<Globe className="w-4 h-4" />
 							</a>
+						)}
+						{project.media?.stores && (
+							<StoreButtons
+								stores={project.media.stores}
+								variant="pill"
+							/>
 						)}
 					</div>
 				)}

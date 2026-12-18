@@ -2,7 +2,7 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Globe } from "lucide-react";
 import { useLanguage } from "@/app/context/LanguageContext";
 import { PROJECTS_MEDIA } from "@/app/constants/projectsData";
 import { ProjectCollage } from "@/app/components/ProjectCollage";
@@ -94,12 +94,8 @@ export default function ProjectsSection() {
 										{project.description}
 									</p>
 
-									{media?.stores && (
-										<StoreButtons stores={media.stores} />
-									)}
-
 									{/* Acciones */}
-									<div className="flex items-center gap-4 pt-4">
+									<div className="flex flex-wrap items-center gap-4 pt-4">
 										<button
 											onClick={() =>
 												setSelectedProject(project)
@@ -140,8 +136,14 @@ export default function ProjectsSection() {
 												aria-label={t.projects.modalLabels.tryDemo}
 												className="w-11 h-11 rounded-full border border-[#3D3D3D] bg-[#1E1E1E]/60 hover:bg-white hover:text-black text-[#A6A6A6] flex items-center justify-center transition-all duration-300"
 											>
-												<ArrowUpRight className="w-5 h-5" />
+												<Globe className="w-5 h-5" />
 											</a>
+										)}
+										{media?.stores && (
+											<StoreButtons
+												stores={media.stores}
+												variant="icon"
+											/>
 										)}
 									</div>
 								</div>
